@@ -8,7 +8,12 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     client.set_activity(
         activity::Activity::new()
             .details("Rust test")
-            .state("uwu"),
+            .state("uwu")
+            .buttons(vec![
+                activity::Button::new("uwu", "https://www.youtube.com/watch?v=dQw4w9WgXcQ"),
+                activity::Button::new("why", "https://youtu.be/zxGGMYZqJhk?si=vZXzLRNjogCAf4zE"),
+            ]),
+
     )?;
 
     loop {
