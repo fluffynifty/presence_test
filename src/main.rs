@@ -7,6 +7,13 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     client.set_activity(
         activity::Activity::new()
+        .assets(
+                activity::Assets::new()
+                    .large_image("https://media1.tenor.com/m/5C2dTYU6OcIAAAAC/boykisser.gif")
+                    .large_text("Boykisser")
+                    .small_image("https://cdn.discordapp.com/emojis/1481401108898250864.webp?size=96&quality=lossless")
+                    .small_text("MUEEHHEHEH"),
+    )
             .details("Rust test")
             .state("uwu")
             .buttons(vec![
